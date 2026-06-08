@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+smc_futures_log.txt
+smc_futures_state.json
+smc_futures_trades.json
+models/
